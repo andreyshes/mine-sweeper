@@ -1,0 +1,59 @@
+.cell {
+  width: 30px;
+  height: 30px;
+  border: 2px outset #999;
+  background: #bbb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.cell:hover:not(.revealed) {
+  background: #ccc;
+}
+
+.cell.revealed {
+  border: 1px solid #777;
+  background: #ddd;
+  cursor: default;
+}
+
+.cell.revealed.mine {
+  background: #f44;
+}
+
+.cell[data-mines="1"] {
+  color: blue;
+}
+
+.cell[data-mines="2"] {
+  color: green;
+}
+
+.cell[data-mines="3"] {
+  color: red;
+}
+
+.cell[data-mines="4"] {
+  color: darkblue;
+}
+
+.cell[data-mines="5"] {
+  color: darkred;
+}
+
+.cell[data-mines="6"] {
+  color: cyan;
+}
+
+.cell[data-mines="7"] {
+  color: black;
+}
+
+.cell[data-mines="8"] {
+  color: gray;
+}

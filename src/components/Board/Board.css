@@ -1,0 +1,115 @@
+.board-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.difficulty-selector {
+  display: flex;
+  gap: 10px;
+}
+
+.difficulty-selector button {
+  padding: 8px 16px;
+  border: 2px solid #666;
+  background: #ddd;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.difficulty-selector button:hover {
+  background: #ccc;
+}
+
+.difficulty-selector button.active {
+  background: #4CAF50;
+  color: white;
+  border-color: #45a049;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  background: #bbb;
+  border: 3px outset #999;
+}
+
+.counter {
+  background: #000;
+  color: #f00;
+  font-family: 'Courier New', monospace;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 5px 10px;
+  border: 2px inset #666;
+  min-width: 60px;
+  text-align: center;
+}
+
+.reset-button {
+  font-size: 32px;
+  background: #bbb;
+  border: 3px outset #999;
+  cursor: pointer;
+  padding: 5px 15px;
+  transition: all 0.1s;
+}
+
+.reset-button:active {
+  border-style: inset;
+}
+
+.board {
+  display: inline-block;
+  border: 3px outset #999;
+  padding: 5px;
+  background: #bbb;
+}
+
+.board-row {
+  display: flex;
+}
+
+.game-message {
+  font-size: 24px;
+  font-weight: bold;
+  padding: 15px 30px;
+  border-radius: 8px;
+  animation: slideIn 0.3s ease-out;
+}
+
+.game-message.win {
+  background: #4CAF50;
+  color: white;
+}
+
+.game-message.lose {
+  background: #f44336;
+  color: white;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
